@@ -1,0 +1,20 @@
+# Build output
+*.out
+*.exe
+*.o
+*.obj
+*.gch
+*.s
+
+# Editor and swap files
+*.swp
+*.swo
+*~
+*.save
+.vscode/
+.idea/
+
+# OS
+desktop.ini
+.DS_Store
+Thumbs.db
