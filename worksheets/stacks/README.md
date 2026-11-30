@@ -1,6 +1,6 @@
 # Stacks
 
-Worksheet 4 of [20XW26 Data Structures Lab](https://github.com/Prem-Dharshan/academics-index/blob/main/courses/20XW26.md). The worksheet as handed out: [`worksheet_4_stacks.pdf`](worksheet_4_stacks.pdf).
+Worksheet 4. The worksheet as handed out: [`worksheet_4_stacks.pdf`](worksheet_4_stacks.pdf).
 
 `stack.h` and `stack.cpp` are the shared Stack ADT used by PS01 to PS04; compile them together with the program, e.g. `g++ PS01_stack_adt_menu.cpp stack.cpp`.
 

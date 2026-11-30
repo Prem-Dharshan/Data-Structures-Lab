@@ -1,6 +1,6 @@
 # Arrays
 
-Worksheet 1 of [20XW26 Data Structures Lab](https://github.com/Prem-Dharshan/academics-index/blob/main/courses/20XW26.md). The worksheet as handed out: [`worksheet_1_arrays.pdf`](worksheet_1_arrays.pdf).
+Worksheet 1. The worksheet as handed out: [`worksheet_1_arrays.pdf`](worksheet_1_arrays.pdf).
 
 ## Index
 

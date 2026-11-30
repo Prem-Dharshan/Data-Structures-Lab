@@ -1,6 +1,6 @@
 # Binary Trees, BST and Heap
 
-Worksheet 7 of [20XW26 Data Structures Lab](https://github.com/Prem-Dharshan/academics-index/blob/main/courses/20XW26.md). The worksheet as handed out: [`worksheet_7_trees.pdf`](worksheet_7_trees.pdf).
+Worksheet 7. The worksheet as handed out: [`worksheet_7_trees.pdf`](worksheet_7_trees.pdf).
 
 `binsearchtree.h` and `BST.cpp` are the shared binary search tree class used by the programs here; compile them together, e.g. `g++ PS01_tree_traversals.cpp BST.cpp`. The worksheet notes: replace binary search tree in place of binary tree in the problems given.
 

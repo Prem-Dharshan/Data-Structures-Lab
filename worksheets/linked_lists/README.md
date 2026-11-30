@@ -1,6 +1,6 @@
 # Linked Lists
 
-Worksheet 6 of [20XW26 Data Structures Lab](https://github.com/Prem-Dharshan/academics-index/blob/main/courses/20XW26.md). The worksheet as handed out: [`worksheet_6_linked_lists.pdf`](worksheet_6_linked_lists.pdf).
+Worksheet 6. The worksheet as handed out: [`worksheet_6_linked_lists.pdf`](worksheet_6_linked_lists.pdf).
 
 `linkedlist.h` and `linkedlist.cpp` are the shared `LinkedList` class used by every program here; compile them together, e.g. `g++ PS08_middle_element.cpp linkedlist.cpp`.
 

@@ -1,6 +1,6 @@
 # Queues
 
-Worksheet 5 of [20XW26 Data Structures Lab](https://github.com/Prem-Dharshan/academics-index/blob/main/courses/20XW26.md). The worksheet as handed out: [`worksheet_5_queues.pdf`](worksheet_5_queues.pdf).
+Worksheet 5. The worksheet as handed out: [`worksheet_5_queues.pdf`](worksheet_5_queues.pdf).
 
 ## Index
 

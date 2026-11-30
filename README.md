@@ -1,6 +1,6 @@
 # Data Structures Lab
 
-Worksheet solutions for **20XW26 Data Structures Lab**, M.Sc. Software Systems, Semester II (2 credits). One folder per worksheet: the worksheet PDF, a README with its questions and an index of my answers, and the code.
+Worksheet solutions for **Data Structures Lab**. One folder per worksheet: the worksheet PDF, a README with its questions and an index of my answers, and the code.
 
 ## Index
 
@@ -30,17 +30,10 @@ Folders are named after the topic in `snake_case`; programs are named `PS<nn>_<p
 
 Compiled binaries, editor swap files and assembly output are left out (see [`.gitignore`](.gitignore)).
 
-<!-- academic-info:start -->
-## About this repository
+<!-- licence:start -->
+## Licence
 
-Coursework from the M.Sc. Software Systems programme (2020 regulations), by Prem Dharshan D.
-
-| Code | Course | Semester | Credits |
-|---|---|---|---|
-| [20XW26](https://github.com/Prem-Dharshan/academics-index/blob/main/courses/20XW26.md) | Data Structures Lab | Semester II | 2 |
-
-- **Authorship:** Written and developed by the author for coursework, except `worksheets/stacks/ajay/` (Ajay, [@hajay180505](https://github.com/hajay180505)) and `worksheets/strings/helpers/strlen_helper.h` (Aparna, [@aparna2004](https://github.com/aparna2004)), both credited.
+- **Authorship:** Written and developed by the author, except `worksheets/stacks/ajay/` (Ajay, [@hajay180505](https://github.com/hajay180505)) and `worksheets/strings/helpers/strlen_helper.h` (Aparna, [@aparna2004](https://github.com/aparna2004)), both credited.
 - **Licence:** [GPL-3.0-only](LICENSE). Copyright © 2023 Prem Dharshan D (Ajay’s files excepted). “Prem Dharshan D™”, “DPD™” and “EWhizard™” are unregistered trademarks of Prem Dharshan D.
-- **Independent work:** not affiliated with, endorsed by, or contributed to by PSG College of Technology or its faculty.
-- **Index:** [all courses and repositories](https://github.com/Prem-Dharshan/academics-index) · full details in [`NOTICE.md`](NOTICE.md)
-<!-- academic-info:end -->
+- Details: [`NOTICE.md`](NOTICE.md)
+<!-- licence:end -->

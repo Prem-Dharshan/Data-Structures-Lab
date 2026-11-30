@@ -1,6 +1,6 @@
 # Graph Traversal
 
-Worksheet 8 of [20XW26 Data Structures Lab](https://github.com/Prem-Dharshan/academics-index/blob/main/courses/20XW26.md). The worksheet as handed out: [`worksheet_8_graphs.pdf`](worksheet_8_graphs.pdf).
+Worksheet 8. The worksheet as handed out: [`worksheet_8_graphs.pdf`](worksheet_8_graphs.pdf).
 
 Both questions carry figures; see the worksheet PDF.
 

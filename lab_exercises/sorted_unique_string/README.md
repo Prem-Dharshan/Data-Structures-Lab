@@ -1,6 +1,6 @@
 # Lab exercise: sorted unique string
 
-Lab exercise of 24 January 2023 for [20XW26 Data Structures Lab](https://github.com/Prem-Dharshan/academics-index/blob/main/courses/20XW26.md).
+Lab exercise of 24 January 2023.
 
 ## Question
 

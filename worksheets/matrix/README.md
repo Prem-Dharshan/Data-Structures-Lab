@@ -1,6 +1,6 @@
 # Matrix
 
-Worksheet 3 of [20XW26 Data Structures Lab](https://github.com/Prem-Dharshan/academics-index/blob/main/courses/20XW26.md). The worksheet as handed out: [`worksheet_3_matrix.pdf`](worksheet_3_matrix.pdf).
+Worksheet 3. The worksheet as handed out: [`worksheet_3_matrix.pdf`](worksheet_3_matrix.pdf).
 
 Questions 1, 2, 3, 5 and 6 carry figures; see the worksheet PDF.
 

@@ -1,6 +1,6 @@
 # Strings
 
-Worksheet 2 of [20XW26 Data Structures Lab](https://github.com/Prem-Dharshan/academics-index/blob/main/courses/20XW26.md). The worksheet as handed out: [`worksheet_2_strings.pdf`](worksheet_2_strings.pdf).
+Worksheet 2. The worksheet as handed out: [`worksheet_2_strings.pdf`](worksheet_2_strings.pdf).
 
 All questions were to be tried without using string functions.
 
